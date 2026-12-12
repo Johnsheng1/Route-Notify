@@ -1,0 +1,111 @@
+{
+  "server": {
+    "name": "JP-Tokyo-VPS",
+    "public_ip": ""
+  },
+  "nexttrace": {
+    "binary_path": "/usr/local/bin/nexttrace",
+    "github_repo": "nxtrace/NTrace-core",
+    "github_mirror": "",
+    "protocol": "icmp",
+    "port": 80,
+    "queries": 3,
+    "max_hops": 30,
+    "timeout_sec": 45,
+    "data_provider": "LeoMoeAPI",
+    "language": "cn",
+    "extra_args": []
+  },
+  "monitor": {
+    "interval_sec": 300,
+    "node_delay_sec": 2,
+    "state_file": "data/state.json",
+    "log_file": "data/route_alarm.log",
+    "notify_on_startup": false
+  },
+  "alert": {
+    "route_change_enabled": true,
+    "route_confirm_count": 2,
+    "latency_spike_enabled": true,
+    "latency_baseline_window": 10,
+    "latency_spike_ratio": 1.5,
+    "latency_spike_abs_ms": 40.0,
+    "latency_hard_limit_ms": 300.0,
+    "loss_threshold_pct": 50.0,
+    "cooldown_sec": 1800,
+    "notify_recovery": true
+  },
+  "telegram": {
+    "enabled": true,
+    "bot_token": "123456789:YOUR_TELEGRAM_BOT_TOKEN",
+    "chat_id": "123456789",
+    "message_thread_id": null,
+    "api_base_url": "https://api.telegram.org",
+    "timeout_sec": 15
+  },
+  "nodes": [
+    {
+      "name": "北京电信",
+      "carrier": "电信",
+      "region": "华北",
+      "host": "bj-ct-v4.ip.zstaticcdn.com",
+      "enabled": true
+    },
+    {
+      "name": "上海电信",
+      "carrier": "电信",
+      "region": "华东",
+      "host": "sh-ct-v4.ip.zstaticcdn.com",
+      "enabled": true
+    },
+    {
+      "name": "广州电信",
+      "carrier": "电信",
+      "region": "华南",
+      "host": "gd-ct-v4.ip.zstaticcdn.com",
+      "enabled": true
+    },
+    {
+      "name": "北京联通",
+      "carrier": "联通",
+      "region": "华北",
+      "host": "bj-cu-v4.ip.zstaticcdn.com",
+      "enabled": true
+    },
+    {
+      "name": "上海联通",
+      "carrier": "联通",
+      "region": "华东",
+      "host": "sh-cu-v4.ip.zstaticcdn.com",
+      "enabled": true
+    },
+    {
+      "name": "广州联通",
+      "carrier": "联通",
+      "region": "华南",
+      "host": "gd-cu-v4.ip.zstaticcdn.com",
+      "enabled": true
+    },
+    {
+      "name": "北京移动",
+      "carrier": "移动",
+      "region": "华北",
+      "host": "bj-cm-v4.ip.zstaticcdn.com",
+      "enabled": true
+    },
+    {
+      "name": "上海移动",
+      "carrier": "移动",
+      "region": "华东",
+      "host": "sh-cm-v4.ip.zstaticcdn.com",
+      "enabled": true
+    },
+    {
+      "name": "广州移动",
+      "carrier": "移动",
+      "region": "华南",
+      "host": "gd-cm-v4.ip.zstaticcdn.com",
+      "enabled": true
+    }
+  ]
+}
