@@ -7,9 +7,11 @@ import unittest
 from pathlib import Path
 
 from route_alarm.classifier import classify_route
+from route_alarm.cli import main as cli_main
 from route_alarm.config import get_default_config, load_config, save_config
 from route_alarm.detector import RouteAnomalyDetector, StateStore
 from route_alarm.nexttrace_runner import HopInfo, TraceResult, parse_nexttrace_json
+from route_alarm.nodes_catalog import find_province, list_provinces, load_catalog, select_nodes
 from route_alarm.notifier import format_global_alert_message
 
 
@@ -231,6 +233,61 @@ class TestAnomalyDetectorAndNotifier(unittest.TestCase):
             loaded = load_config(cfg_path)
             self.assertEqual(loaded["server"]["name"], "Test-VPS")
             self.assertEqual(len(loaded["nodes"]), 9)
+
+
+class TestZstaticProvinceCityCatalog(unittest.TestCase):
+    def test_catalog_loaded_with_31_provinces(self) -> None:
+        cat = load_catalog()
+        provinces = list_provinces(cat)
+        self.assertEqual(len(provinces), 31)
+        gd = find_province("广东省", cat)
+        self.assertIsNotNone(gd)
+        assert gd is not None
+        self.assertIn("深圳", gd["cities"])
+
+    def test_select_nodes_by_province_and_city(self) -> None:
+        prov_nodes = select_nodes(provinces=["北京", "广东"], carriers=["电信", "联通"], level="province")
+        self.assertEqual(len(prov_nodes), 4)
+        self.assertTrue(all(n["level"] == "province" for n in prov_nodes))
+
+        city_nodes = select_nodes(cities=["深圳", "广州"], carriers=["ct", "cu", "cm"], level="city")
+        self.assertGreaterEqual(len(city_nodes), 2)
+        self.assertTrue(all(n["level"] == "city" for n in city_nodes))
+        self.assertTrue(all(n["port"] == 443 for n in city_nodes))
+
+    def test_non_interactive_setup_cli_with_tg_and_province_args(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            cfg_path = Path(tmp) / "config.json"
+            fake_bin = Path(tmp) / "fake_nexttrace.exe"
+            fake_bin.write_text("dummy", encoding="utf-8")
+            rc = cli_main(
+                [
+                    "--config",
+                    str(cfg_path),
+                    "setup",
+                    "--non-interactive",
+                    "--name",
+                    "JP-Test",
+                    "--ip",
+                    "1.2.3.4",
+                    "--tg-token",
+                    "123:ABC",
+                    "--tg-chat-id",
+                    "999888",
+                    "--provinces",
+                    "广东,上海",
+                    "--carriers",
+                    "电信,联通",
+                    "--nexttrace-path",
+                    str(fake_bin),
+                ]
+            )
+            self.assertEqual(rc, 0)
+            loaded = load_config(cfg_path)
+            self.assertEqual(loaded["server"]["name"], "JP-Test")
+            self.assertEqual(loaded["telegram"]["bot_token"], "123:ABC")
+            self.assertEqual(loaded["telegram"]["chat_id"], "999888")
+            self.assertEqual(len(loaded["nodes"]), 4)
 
 
 if __name__ == "__main__":

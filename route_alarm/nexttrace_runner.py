@@ -290,7 +290,11 @@ def resolve_binary(binary_path: str) -> str:
     )
 
 
-def build_nexttrace_command(host: str, nt_config: Dict[str, Any]) -> List[str]:
+def build_nexttrace_command(
+    host: str,
+    nt_config: Dict[str, Any],
+    node_port: Optional[int] = None,
+) -> List[str]:
     """Build CLI arguments for NextTrace."""
     binary = resolve_binary(nt_config.get("binary_path", "/usr/local/bin/nexttrace"))
     cmd: List[str] = [binary, "--json"]
@@ -298,12 +302,12 @@ def build_nexttrace_command(host: str, nt_config: Dict[str, Any]) -> List[str]:
     protocol = str(nt_config.get("protocol", "icmp")).lower()
     if protocol == "tcp":
         cmd.append("--tcp")
-        port = nt_config.get("port")
+        port = node_port or nt_config.get("port")
         if port:
             cmd.extend(["--port", str(port)])
     elif protocol == "udp":
         cmd.append("--udp")
-        port = nt_config.get("port")
+        port = node_port or nt_config.get("port")
         if port:
             cmd.extend(["--port", str(port)])
 
@@ -335,8 +339,13 @@ def run_trace(node: Dict[str, Any], nt_config: Dict[str, Any]) -> TraceResult:
     region = str(node.get("region", ""))
     timeout_sec = int(nt_config.get("timeout_sec", 45))
 
+    node_port = node.get("port")
     try:
-        cmd = build_nexttrace_command(host, nt_config)
+        cmd = build_nexttrace_command(
+            host,
+            nt_config,
+            node_port=int(node_port) if node_port else None,
+        )
     except FileNotFoundError as exc:
         return TraceResult(
             node_name=node_name,

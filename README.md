@@ -1,11 +1,11 @@
 # Route Alarm — VPS 中国固定节点路由与延迟异常监控
 
-基于开源路由追踪工具 [NextTrace (`nxtrace/NTrace-core`)](https://github.com/nxtrace/NTrace-core) 的轻量级 Python 监控程序，专为远程 Linux VPS 设计，**零第三方 Python 依赖**（仅使用 Python 3.8+ 标准库）。
+基于 [NextTrace (`nxtrace/NTrace-core`)](https://github.com/nxtrace/NTrace-core) 与 [Zstatic CDN 三网省市节点目录](https://www.zstaticcdn.com/) 的轻量级 Python 监控程序，专为远程 Linux VPS 设计，**零第三方 Python 依赖**（仅使用 Python 3.8+ 标准库）。
 
 ## 核心功能
 
-1. **自动从 GitHub 下载安装 NextTrace**：自动识别 VPS 系统与 CPU 架构（`amd64` / `arm64` / `armv7` 等），从 `nxtrace/NTrace-core` Releases 下载二进制文件。
-2. **仅限探测中国固定节点**：内置北/上/广电信、联通、移动 9 个中国大陆固定测速节点（支持在 `config.json` 中自由增删或启停）。
+1. **GitHub 一键部署（支持带参数全自动安装）**：通过一条 `curl` 命令即可完成仓库拉取、安装 `nexttrace`、配置 Telegram Bot、按**省 -> 市分级**选择中国固定节点，并启动 `systemd` 常驻服务。
+2. **完整收录 Zstatic CDN 中国省 -> 市分级节点**：内置全国 **31 个省份**（93 个省级三网节点）及 **208 个城市**（231 个市级节点），支持随时通过 `python3 main.py nodes --sync` 在线同步最新目录。
 3. **自动识别常见中国回程与国际中转线路**：
    - **电信系**：`CN2 GIA`、`CN2 GIA (CTGNet)`、`CN2 GT`、`电信 163 (AS4134)`
    - **联通系**：`联通 9929 (CUII)`、`联通 4837 (169)`、`CUG (AS10099)`
@@ -19,76 +19,95 @@
 
 ---
 
-## 远程 VPS 快速部署
+## 远程 VPS 一键部署
 
-在远程 VPS 上直接克隆仓库并运行一键部署脚本：
+### 方式 1：带 Telegram 参数全自动一键部署（推荐）
+
+传入 `--tg-token` 和 `--tg-chat-id` 时自动进入非交互模式，一条命令直接部署并启动后台服务：
 
 ```bash
-git clone https://github.com/Johnsheng1/Route-Notify.git /opt/route-alarm
-cd /opt/route-alarm
-chmod +x deploy.sh
-sudo bash deploy.sh
+# 示例 A：按省份选择（北/上/广三网省级节点）
+sudo bash <(curl -fsSL https://raw.githubusercontent.com/Johnsheng1/Route-Notify/main/deploy.sh) \
+  --tg-token "123456789:YOUR_BOT_TOKEN" \
+  --tg-chat-id "987654321" \
+  --name "JP-Tokyo-01" \
+  --provinces "北京,上海,广东" \
+  --carriers "电信,联通,移动" \
+  --interval 300 \
+  --test-tg \
+  --install-service
 ```
 
-向导会依次引导你完成：
-1. VPS 名称与公网 IP
-2. Telegram Bot Token 与 Chat ID
-3. 巡检间隔、协议（ICMP/TCP/UDP）与延迟剧增阈值
-4. 中国固定节点预设（9 节点全量 / 3 节点精简）
-5. 自动从 GitHub 下载安装 `nexttrace`
-6. 发送 Telegram 测试消息并可选安装 `systemd` 后台常驻服务
+```bash
+# 示例 B：按城市选择（指定市级节点，如 深圳/广州/杭州/成都）
+sudo bash <(curl -fsSL https://raw.githubusercontent.com/Johnsheng1/Route-Notify/main/deploy.sh) \
+  --tg-token "123456789:YOUR_BOT_TOKEN" \
+  --tg-chat-id "987654321" \
+  --name "US-LA-CN2" \
+  --cities "深圳,广州,杭州,成都" \
+  --carriers "电信,联通,移动" \
+  --protocol tcp \
+  --test-tg \
+  --install-service
+```
+
+### 方式 2：交互式部署（支持按 省 -> 市 分级菜单选择）
+
+```bash
+sudo bash <(curl -fsSL https://raw.githubusercontent.com/Johnsheng1/Route-Notify/main/deploy.sh)
+```
 
 ---
 
-## 常用 CLI 命令
+## 一键脚本可用参数一览
+
+| 参数 | 说明 | 示例 |
+| --- | --- | --- |
+| `--tg-token` | Telegram Bot Token | `--tg-token "123456:ABC..."` |
+| `--tg-chat-id` | Telegram Chat ID（个人/群组/频道） | `--tg-chat-id "-100123456789"` |
+| `--tg-thread-id` | 可选 Telegram 群组话题 Thread ID | `--tg-thread-id 42` |
+| `--tg-api-base` | 可选自定义 Telegram API 反代地址 | `--tg-api-base "https://tg.example.com"` |
+| `--name` | VPS 主机别名 | `--name "HK-BGP-01"` |
+| `--provinces` | 省份列表（逗号分隔） | `--provinces "北京,上海,广东,江苏"` |
+| `--cities` | 城市列表（逗号分隔） | `--cities "深圳,杭州,南京,武汉"` |
+| `--carriers` | 运营商过滤（支持 `电信/联通/移动` 或 `ct/cu/cm`） | `--carriers "电信,联通"` |
+| `--level` | 节点层级：`auto` / `province` / `city` / `both` | `--level both` |
+| `--interval` | 巡检周期（秒，默认 `300`） | `--interval 180` |
+| `--protocol` | 探测协议：`icmp` / `tcp` / `udp` | `--protocol tcp` |
+| `--spike-ratio` | 延迟剧增倍率阈值（默认 `1.5`） | `--spike-ratio 1.8` |
+| `--spike-abs` | 延迟剧增最小增量 ms（默认 `40`） | `--spike-abs 50` |
+| `--hard-limit` | 延迟绝对硬阈值 ms（默认 `300`） | `--hard-limit 250` |
+| `--mirror` | GitHub 加速镜像前缀（下载 nexttrace） | `--mirror "https://ghfast.top/"` |
+| `--sync-nodes` | 部署前在线从 Zstatic CDN 同步最新节点 | `--sync-nodes` |
+| `--test-tg` | 配置完成后立即发送 Telegram 测试消息 | `--test-tg` |
+| `--install-service` | 自动安装并启动 `systemd` 后台常驻服务 | `--install-service` |
+| `--install-dir` | 自定义安装目录（默认 `/opt/route-alarm`） | `--install-dir /srv/route-alarm` |
+
+---
+
+## 常用运维命令
+
+默认安装在 `/opt/route-alarm`：
 
 ```bash
-# 交互式快速配置向导
-python3 main.py setup
+cd /opt/route-alarm
 
-# 单独从 GitHub 下载/更新 NextTrace
-sudo python3 main.py install-nexttrace --force
+# 查看全国 31 省目录与各省下辖市级节点
+python3 main.py nodes
+python3 main.py nodes --province 广东
+python3 main.py nodes --sync            # 从 zstaticcdn.com 在线更新目录
 
-# 单次巡检中国固定节点并在终端打印表格
+# 单次巡检并打印表格 / 推送完整报告到 Telegram
 python3 main.py once
-
-# 单次巡检并推送完整报告到 Telegram
 python3 main.py once --notify --summary
 
-# 测试 Telegram 机器人连通性
-python3 main.py test-tg
-
-# 查看各节点当前历史基准线路与基准延迟
+# 查看历史基准线路与延迟
 python3 main.py status
 
-# 前台持续运行监控
-python3 main.py run
+# 发送 Telegram 连通性测试
+python3 main.py test-tg
 
-# 安装并启动 systemd 服务（Linux）
-sudo python3 main.py install-service
-```
-
-查看后台服务状态与实时日志：
-
-```bash
+# 查看 systemd 后台服务与实时日志
 systemctl status route-alarm
 journalctl -u route-alarm -f
 ```
-
----
-
-## 关键配置项说明 (`config.json`)
-
-完整示例见 [config.example.json](config.example.json)：
-
-| 配置项 | 默认值 | 说明 |
-| --- | --- | --- |
-| `nexttrace.protocol` | `icmp` | 探测协议，支持 `icmp` / `tcp` / `udp` |
-| `monitor.interval_sec` | `300` | 巡检周期（秒） |
-| `alert.route_confirm_count` | `2` | 连续 N 次检测到新线路才确认变更（防抖） |
-| `alert.latency_baseline_window` | `10` | 正常延迟滑动基准窗口大小 |
-| `alert.latency_spike_ratio` | `1.5` | 延迟相对基准的剧增倍率阈值 |
-| `alert.latency_spike_abs_ms` | `40.0` | 延迟相对基准的最小增量阈值 (ms) |
-| `alert.latency_hard_limit_ms` | `300.0` | 延迟绝对硬阈值 (ms)，超过立即告警 |
-| `alert.cooldown_sec` | `1800` | 同节点同类告警冷却时间（秒） |
-| `alert.notify_recovery` | `true` | 延迟或连通性恢复正常时是否发送恢复通知 |

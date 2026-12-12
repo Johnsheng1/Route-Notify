@@ -1,0 +1,2903 @@
+{
+  "source": "https://www.zstaticcdn.com/api/v1/DescribeAllNodes",
+  "updated_at": "2026-11-29T11:22:24Z",
+  "provinces": [
+    {
+      "province": "河北",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "he-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "he-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "he-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "he-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "he-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "he-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "廊坊": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "he-langfang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "he-langfang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "雄安": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "he-xiongan-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "he-xiongan-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "保定": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "he-baoding-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "he-baoding-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "沧州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "he-cangzhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "he-cangzhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "承德": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "he-chengde-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "he-chengde-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "邯郸": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "he-handan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "he-handan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "衡水": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "he-hengshui-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "he-hengshui-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "石家庄": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "he-shijiazhuang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "he-shijiazhuang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "唐山": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "he-tangshan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "he-tangshan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "邢台": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "he-xingtai-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "he-xingtai-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "山西",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "sx-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "sx-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "sx-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "sx-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "sx-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "sx-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "太原": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "sx-taiyuan-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sx-taiyuan-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "长治": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sx-changzhi-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sx-changzhi-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "晋中": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sx-jinzhong-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sx-jinzhong-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "临汾": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sx-linfen-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sx-linfen-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "吕梁": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sx-lvliang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sx-lvliang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "朔州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sx-shuozhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sx-shuozhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "阳泉": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sx-yangquan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sx-yangquan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "运城": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sx-yuncheng-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sx-yuncheng-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "辽宁",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "ln-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "ln-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "ln-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "ln-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "ln-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "ln-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "辽阳": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "ln-liaoyang-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ln-liaoyang-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "朝阳": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ln-chaoyang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ln-chaoyang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "大连": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ln-dalian-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ln-dalian-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "丹东": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ln-dandong-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ln-dandong-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "抚顺": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ln-fushun-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ln-fushun-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "阜新": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ln-fuxin-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ln-fuxin-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "葫芦岛": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ln-huludao-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ln-huludao-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "锦州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ln-jinzhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ln-jinzhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "沈阳": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ln-shenyang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ln-shenyang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "铁岭": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ln-tieling-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ln-tieling-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "营口": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ln-yingkou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ln-yingkou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "吉林",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "jl-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "jl-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "jl-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "jl-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "jl-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "jl-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "长春": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "jl-changchun-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "jl-changchun-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "吉林": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "jl-jilin-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "jl-jilin-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "四平": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "jl-siping-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "jl-siping-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "松原": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "jl-songyuan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "jl-songyuan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "通化": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "jl-tonghua-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "jl-tonghua-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "黑龙江",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "hl-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "hl-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "hl-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "hl-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "hl-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "hl-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "大庆": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hl-daqing-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hl-daqing-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "大兴安岭": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hl-daxinganling-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hl-daxinganling-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "哈尔滨": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hl-haerbin-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hl-haerbin-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "鹤岗": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hl-hegang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hl-hegang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "黑河": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hl-heihe-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hl-heihe-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "佳木斯": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hl-jiamusi-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hl-jiamusi-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "鸡西": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hl-jixi-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hl-jixi-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "牡丹江": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hl-mudanjiang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hl-mudanjiang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "齐齐哈尔": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hl-qiqihaer-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hl-qiqihaer-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "七台河": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hl-qitaihe-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hl-qitaihe-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "双鸭山": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hl-shuangyashan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hl-shuangyashan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "绥化": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hl-suihua-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hl-suihua-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "伊春": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hl-yichun-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hl-yichun-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "江苏",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "js-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "js-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "js-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "js-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "js-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "js-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "无锡": {
+          "mobile": {
+            "carrier": "移动",
+            "carrier_code": "mobile",
+            "host": "js-wuxi-cm-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "js-wuxi-cm-v4.ip.zstaticcdn.com:443"
+          },
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "js-wuxi-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "js-wuxi-cu-v4.ip.zstaticcdn.com:443"
+          },
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "js-wuxi-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "js-wuxi-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "苏州": {
+          "mobile": {
+            "carrier": "移动",
+            "carrier_code": "mobile",
+            "host": "js-suzhou-cm-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "js-suzhou-cm-v4.ip.zstaticcdn.com:443"
+          },
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "js-suzhou-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "js-suzhou-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "南京": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "js-nanjing-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "js-nanjing-ct-v4.ip.zstaticcdn.com:443"
+          },
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "js-nanjing-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "js-nanjing-cu-v4.ip.zstaticcdn.com:443"
+          },
+          "mobile": {
+            "carrier": "移动",
+            "carrier_code": "mobile",
+            "host": "js-nanjing-cm-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "js-nanjing-cm-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "镇江": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "js-zhenjiang-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "js-zhenjiang-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "台州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "js-taizhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "js-taizhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "连云港": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "js-lianyungang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "js-lianyungang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "南通": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "js-nantong-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "js-nantong-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "徐州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "js-xuzhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "js-xuzhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "盐城": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "js-yancheng-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "js-yancheng-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "扬州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "js-yangzhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "js-yangzhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "浙江",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "zj-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "zj-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "zj-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "zj-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "zj-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "zj-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "宁波": {
+          "mobile": {
+            "carrier": "移动",
+            "carrier_code": "mobile",
+            "host": "zj-ningbo-cm-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "zj-ningbo-cm-v4.ip.zstaticcdn.com:443"
+          },
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "zj-ningbo-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "zj-ningbo-cu-v4.ip.zstaticcdn.com:443"
+          },
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "zj-ningbo-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "zj-ningbo-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "杭州": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "zj-hangzhou-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "zj-hangzhou-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "台州": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "zj-taizhou-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "zj-taizhou-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "湖州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "zj-huzhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "zj-huzhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "嘉兴": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "zj-jiaxing-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "zj-jiaxing-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "金华": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "zj-jinhua-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "zj-jinhua-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "丽水": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "zj-lishui-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "zj-lishui-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "绍兴": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "zj-shaoxing-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "zj-shaoxing-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "温州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "zj-wenzhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "zj-wenzhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "安徽",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "ah-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "ah-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "ah-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "ah-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "ah-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "ah-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "芜湖": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "ah-wuhu-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ah-wuhu-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "合肥": {
+          "mobile": {
+            "carrier": "移动",
+            "carrier_code": "mobile",
+            "host": "ah-hefei-cm-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ah-hefei-cm-v4.ip.zstaticcdn.com:443"
+          },
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "ah-hefei-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ah-hefei-ct-v4.ip.zstaticcdn.com:443"
+          },
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ah-hefei-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ah-hefei-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "安庆": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ah-anqing-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ah-anqing-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "蚌埠": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ah-bengbu-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ah-bengbu-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "亳州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ah-bozhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ah-bozhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "宿州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ah-suzhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ah-suzhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "福建",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "fj-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "fj-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "fj-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "fj-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "fj-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "fj-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "厦门": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "fj-xiamen-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "fj-xiamen-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "宁德": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "fj-ningde-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "fj-ningde-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "南平": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "fj-nanping-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "fj-nanping-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "福州": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "fj-fuzhou-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "fj-fuzhou-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "龙岩": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "fj-longyan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "fj-longyan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "莆田": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "fj-putian-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "fj-putian-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "泉州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "fj-quanzhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "fj-quanzhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "三明": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "fj-sanming-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "fj-sanming-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "漳州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "fj-zhangzhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "fj-zhangzhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "江西",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "jx-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "jx-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "jx-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "jx-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "jx-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "jx-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "抚州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "jx-fuzhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "jx-fuzhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "吉安": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "jx-jian-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "jx-jian-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "景德镇": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "jx-jingdezhen-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "jx-jingdezhen-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "九江": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "jx-jiujiang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "jx-jiujiang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "南昌": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "jx-nanchang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "jx-nanchang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "上饶": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "jx-shangrao-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "jx-shangrao-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "新余": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "jx-xinyu-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "jx-xinyu-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "宜春": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "jx-yichun-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "jx-yichun-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "鹰潭": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "jx-yingtan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "jx-yingtan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "山东",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "sd-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "sd-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "sd-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "sd-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "sd-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "sd-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "济南": {
+          "mobile": {
+            "carrier": "移动",
+            "carrier_code": "mobile",
+            "host": "sd-jinan-cm-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sd-jinan-cm-v4.ip.zstaticcdn.com:443"
+          },
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sd-jinan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sd-jinan-cu-v4.ip.zstaticcdn.com:443"
+          },
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "sd-jinan-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sd-jinan-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "青岛": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "sd-qingdao-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sd-qingdao-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "滨州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sd-binzhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sd-binzhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "东营": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sd-dongying-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sd-dongying-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "菏泽": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sd-heze-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sd-heze-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "济宁": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sd-jining-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sd-jining-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "临沂": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sd-linyi-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sd-linyi-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "泰安": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sd-taian-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sd-taian-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "潍坊": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sd-weifang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sd-weifang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "威海": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sd-weihai-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sd-weihai-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "烟台": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sd-yantai-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sd-yantai-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "枣庄": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sd-zaozhuang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sd-zaozhuang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "淄博": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sd-zibo-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sd-zibo-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "河南",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "ha-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "ha-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "ha-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "ha-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "ha-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "ha-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "郑州": {
+          "mobile": {
+            "carrier": "移动",
+            "carrier_code": "mobile",
+            "host": "ha-zhengzhou-cm-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ha-zhengzhou-cm-v4.ip.zstaticcdn.com:443"
+          },
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "ha-zhengzhou-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ha-zhengzhou-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "洛阳": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ha-luoyang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ha-luoyang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "安阳": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ha-anyang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ha-anyang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "鹤壁": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ha-hebi-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ha-hebi-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "焦作": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ha-jiaozuo-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ha-jiaozuo-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "济源": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ha-jiyuan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ha-jiyuan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "开封": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ha-kaifeng-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ha-kaifeng-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "漯河": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ha-luohe-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ha-luohe-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "南阳": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ha-nanyang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ha-nanyang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "平顶山": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ha-pingdingshan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ha-pingdingshan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "三门峡": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ha-sanmenxia-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ha-sanmenxia-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "商丘": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ha-shangqiu-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ha-shangqiu-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "新乡": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ha-xinxiang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ha-xinxiang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "信阳": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ha-xinyang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ha-xinyang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "许昌": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ha-xuchang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ha-xuchang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "周口": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ha-zhoukou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ha-zhoukou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "驻马店": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "ha-zhumadian-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "ha-zhumadian-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "湖北",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "hb-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "hb-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "hb-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "hb-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "hb-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "hb-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "武汉": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "hb-wuhan-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hb-wuhan-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "孝感": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "hb-xiaogan-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hb-xiaogan-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "宜昌": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "hb-yichang-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hb-yichang-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "襄阳": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "hb-xiangyang-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hb-xiangyang-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "鄂州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hb-ezhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hb-ezhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "黄冈": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hb-huanggang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hb-huanggang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "黄石": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hb-huangshi-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hb-huangshi-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "荆门": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hb-jingmen-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hb-jingmen-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "荆州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hb-jingzhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hb-jingzhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "十堰": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hb-shiyan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hb-shiyan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "随州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hb-suizhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hb-suizhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "湖南",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "hn-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "hn-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "hn-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "hn-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "hn-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "hn-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "株洲": {
+          "mobile": {
+            "carrier": "移动",
+            "carrier_code": "mobile",
+            "host": "hn-zhuzhou-cm-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hn-zhuzhou-cm-v4.ip.zstaticcdn.com:443"
+          },
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "hn-zhuzhou-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hn-zhuzhou-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "郴州": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "hn-chenzhou-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hn-chenzhou-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "长沙": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "hn-changsha-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hn-changsha-ct-v4.ip.zstaticcdn.com:443"
+          },
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hn-changsha-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hn-changsha-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "怀化": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "hn-huaihua-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hn-huaihua-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "永州": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "hn-yongzhou-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hn-yongzhou-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "衡阳": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hn-hengyang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hn-hengyang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "娄底": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hn-loudi-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hn-loudi-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "邵阳": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hn-shaoyang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hn-shaoyang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "湘潭": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hn-xiangtan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hn-xiangtan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "湘西": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hn-xiangxi-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hn-xiangxi-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "张家界": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "hn-zhangjiajie-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hn-zhangjiajie-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "广东",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "gd-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "gd-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "gd-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "gd-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "gd-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "gd-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "东莞": {
+          "mobile": {
+            "carrier": "移动",
+            "carrier_code": "mobile",
+            "host": "gd-dongguan-cm-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-dongguan-cm-v4.ip.zstaticcdn.com:443"
+          },
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gd-dongguan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-dongguan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "广州": {
+          "mobile": {
+            "carrier": "移动",
+            "carrier_code": "mobile",
+            "host": "gd-guangzhou-cm-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-guangzhou-cm-v4.ip.zstaticcdn.com:443"
+          },
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "gd-guangzhou-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-guangzhou-ct-v4.ip.zstaticcdn.com:443"
+          },
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gd-guangzhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-guangzhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "深圳": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "gd-shenzhen-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-shenzhen-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "揭阳": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "gd-jieyang-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-jieyang-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "潮州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gd-chaozhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-chaozhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "佛山": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gd-foshan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-foshan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "河源": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gd-heyuan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-heyuan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "惠州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gd-huizhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-huizhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "江门": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gd-jiangmen-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-jiangmen-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "茂名": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gd-maoming-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-maoming-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "汕头": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gd-shantou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-shantou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "汕尾": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gd-shanwei-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-shanwei-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "韶关": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gd-shaoguan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-shaoguan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "阳江": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gd-yangjiang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-yangjiang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "云浮": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gd-yunfu-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-yunfu-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "湛江": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gd-zhanjiang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-zhanjiang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "肇庆": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gd-zhaoqing-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-zhaoqing-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "中山": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gd-zhongshan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-zhongshan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "珠海": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gd-zhuhai-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gd-zhuhai-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "海南",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "hi-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "hi-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "hi-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "hi-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "hi-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "hi-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "海口": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "hi-haikou-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "hi-haikou-ct-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "四川",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "sc-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "sc-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "sc-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "sc-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "sc-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "sc-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "成都": {
+          "mobile": {
+            "carrier": "移动",
+            "carrier_code": "mobile",
+            "host": "sc-chengdu-cm-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sc-chengdu-cm-v4.ip.zstaticcdn.com:443"
+          },
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sc-chengdu-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sc-chengdu-cu-v4.ip.zstaticcdn.com:443"
+          },
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "sc-chengdu-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sc-chengdu-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "达州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sc-dazhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sc-dazhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "乐山": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sc-leshan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sc-leshan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "凉山": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sc-liangshan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sc-liangshan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "泸州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sc-luzhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sc-luzhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "绵阳": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sc-mianyang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sc-mianyang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "内江": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sc-neijiang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sc-neijiang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "资阳": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sc-ziyang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sc-ziyang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "贵州",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "gz-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "gz-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "gz-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "gz-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "gz-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "gz-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "贵阳": {
+          "mobile": {
+            "carrier": "移动",
+            "carrier_code": "mobile",
+            "host": "gz-guiyang-cm-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gz-guiyang-cm-v4.ip.zstaticcdn.com:443"
+          },
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gz-guiyang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gz-guiyang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "云南",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "yn-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "yn-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "yn-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "yn-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "yn-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "yn-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "德宏": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "yn-dehong-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "yn-dehong-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "昆明": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "yn-kunming-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "yn-kunming-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "普洱": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "yn-puer-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "yn-puer-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "曲靖": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "yn-qujing-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "yn-qujing-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "西双版纳": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "yn-xishuangbanna-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "yn-xishuangbanna-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "陕西",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "sn-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "sn-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "sn-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "sn-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "sn-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "sn-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "西安": {
+          "mobile": {
+            "carrier": "移动",
+            "carrier_code": "mobile",
+            "host": "sn-xian-cm-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sn-xian-cm-v4.ip.zstaticcdn.com:443"
+          },
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "sn-xian-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sn-xian-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "咸阳": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sn-xianyang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sn-xianyang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "安康": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sn-ankang-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sn-ankang-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "渭南": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sn-weinan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sn-weinan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "宝鸡": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sn-baoji-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sn-baoji-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "商洛": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sn-shangluo-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sn-shangluo-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "榆林": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "sn-yulin-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "sn-yulin-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "甘肃",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "gs-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "gs-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "gs-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "gs-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "gs-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "gs-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "兰州": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "gs-lanzhou-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gs-lanzhou-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "中卫": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "gs-zhongwei-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gs-zhongwei-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "庆阳": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "gs-qingyang-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gs-qingyang-ct-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "青海",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "qh-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "qh-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "qh-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "qh-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "qh-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "qh-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "西宁": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "qh-xining-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "qh-xining-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "内蒙古",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "nm-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "nm-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "nm-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "nm-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "nm-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "nm-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "呼和浩特": {
+          "mobile": {
+            "carrier": "移动",
+            "carrier_code": "mobile",
+            "host": "nm-huhehaote-cm-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "nm-huhehaote-cm-v4.ip.zstaticcdn.com:443"
+          },
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "nm-huhehaote-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "nm-huhehaote-cu-v4.ip.zstaticcdn.com:443"
+          },
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "nm-huhehaote-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "nm-huhehaote-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "包头": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "nm-baotou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "nm-baotou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "巴彦淖尔": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "nm-bayannaoer-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "nm-bayannaoer-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "赤峰": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "nm-chifeng-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "nm-chifeng-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "呼伦贝尔": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "nm-hulunbeier-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "nm-hulunbeier-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "通辽": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "nm-tongliao-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "nm-tongliao-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "乌海": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "nm-wuhai-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "nm-wuhai-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "乌兰察布": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "nm-wulanchabu-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "nm-wulanchabu-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "锡林郭勒": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "nm-xilinguole-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "nm-xilinguole-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "兴安": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "nm-xingan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "nm-xingan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "广西",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "gx-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "gx-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "gx-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "gx-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "gx-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "gx-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "桂林": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gx-guilin-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gx-guilin-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "柳州": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gx-liuzhou-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gx-liuzhou-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "南宁": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "gx-nanning-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "gx-nanning-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "西藏",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "xz-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "xz-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "xz-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "xz-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "xz-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "xz-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "拉萨": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "xz-lasa-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "xz-lasa-ct-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "宁夏",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "nx-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "nx-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "nx-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "nx-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "nx-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "nx-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "银川": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "nx-yinchuan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "nx-yinchuan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "新疆",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "xj-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "xj-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "xj-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "xj-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "xj-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "xj-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {
+        "乌鲁木齐": {
+          "telecom": {
+            "carrier": "电信",
+            "carrier_code": "telecom",
+            "host": "xj-wulumuqi-ct-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "xj-wulumuqi-ct-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "巴音郭楞": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "xj-bayinguoleng-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "xj-bayinguoleng-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "哈密": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "xj-hami-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "xj-hami-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "和田": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "xj-hetian-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "xj-hetian-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "石河子": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "xj-shihezi-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "xj-shihezi-cu-v4.ip.zstaticcdn.com:443"
+          }
+        },
+        "吐鲁番": {
+          "unicom": {
+            "carrier": "联通",
+            "carrier_code": "unicom",
+            "host": "xj-tulufan-cu-v4.ip.zstaticcdn.com",
+            "port": 443,
+            "endpoint": "xj-tulufan-cu-v4.ip.zstaticcdn.com:443"
+          }
+        }
+      }
+    },
+    {
+      "province": "北京",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "bj-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "bj-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "bj-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "bj-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "bj-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "bj-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {}
+    },
+    {
+      "province": "天津",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "tj-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "tj-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "tj-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "tj-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "tj-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "tj-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {}
+    },
+    {
+      "province": "上海",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "sh-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "sh-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "sh-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "sh-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "sh-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "sh-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {}
+    },
+    {
+      "province": "重庆",
+      "province_nodes": {
+        "mobile": {
+          "carrier": "移动",
+          "carrier_code": "mobile",
+          "host": "cq-cm-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "cq-cm-v4.ip.zstaticcdn.com:80"
+        },
+        "unicom": {
+          "carrier": "联通",
+          "carrier_code": "unicom",
+          "host": "cq-cu-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "cq-cu-v4.ip.zstaticcdn.com:80"
+        },
+        "telecom": {
+          "carrier": "电信",
+          "carrier_code": "telecom",
+          "host": "cq-ct-v4.ip.zstaticcdn.com",
+          "port": 80,
+          "endpoint": "cq-ct-v4.ip.zstaticcdn.com:80"
+        }
+      },
+      "cities": {}
+    }
+  ]
+}
